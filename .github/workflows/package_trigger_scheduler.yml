@@ -1,10 +1,6 @@
 name: Package Trigger Scheduler
 
-on:
-  schedule:
-    - cron:  '03 5 * * 4'
-  workflow_dispatch:
-
+on: workflow_dispatch
 jobs:
   package-trigger-scheduler:
     runs-on: ubuntu-latest
